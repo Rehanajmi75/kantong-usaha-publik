@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kantong Usaha</title>
+<meta name="description" content="Kantong Usaha adalah game jualan santai untuk Android. Racik es teh dan kopi, atur harga, lalu besarkan gerobak jadi kios dan ruko.">
+<meta name="theme-color" content="#4a2e22">
+<link rel="icon" href="gambar/ikon.png">
+<style>
+@font-face{font-family:"Baloo 2";font-weight:700;font-display:swap;src:url(huruf/baloo-2-latin-700-normal.woff2)}
+@font-face{font-family:"Baloo 2";font-weight:800;font-display:swap;src:url(huruf/baloo-2-latin-800-normal.woff2)}
+@font-face{font-family:Nunito;font-weight:600;font-display:swap;src:url(huruf/nunito-latin-600-normal.woff2)}
+@font-face{font-family:Nunito;font-weight:800;font-display:swap;src:url(huruf/nunito-latin-800-normal.woff2)}
+:root{color-scheme:light;--kertas:#fbf1dc;--kartu:#fffaf0;--garis:#e2c99d;--tinta:#4a2e22;--bata:#c2583f;--bata2:#9c4130;--teal:#2f5a54}
+*{box-sizing:border-box}
+body{margin:0;background:var(--kertas);color:var(--tinta);font:600 17px/1.6 Nunito,system-ui,sans-serif}
+h1,h2{font-family:"Baloo 2",Nunito,system-ui,sans-serif;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-weight:800;font-size:34px}
+h2{font-weight:700;font-size:24px}
+p{margin:0}
+a{color:var(--bata2);text-underline-offset:3px}
+a:focus-visible,.layar:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:6px}
+.utama{display:block;width:100%;height:auto}
+.tenda{height:18px;background:radial-gradient(circle at 18px 0,var(--bata) 17.5px,transparent 18px) 0 0/72px 18px repeat-x,radial-gradient(circle at 18px 0,#fff6e2 17.5px,transparent 18px) 36px 0/72px 18px repeat-x}
+main{max-width:720px;margin:0 auto;padding:20px 20px 8px}
+.merek{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.merek img{width:64px;height:64px;border-radius:16px;flex:none}
+.status{margin-top:14px;font-weight:800;color:var(--teal)}
+section{margin-top:34px}
+section h2{margin-bottom:10px}
+.layar{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;margin:22px -20px 0;padding:0 20px 8px}
+.layar img{display:block;width:min(62vw,232px);aspect-ratio:9/16;height:auto;flex:none;border-radius:16px;scroll-snap-align:center;border:1px solid var(--garis)}
+ul{margin:0;padding:0;list-style:none}
+li{padding:10px 0;border-top:1px solid var(--garis)}
+li:first-child{border-top:0;padding-top:0}
+.masuk{background:var(--kartu);border:1px solid var(--garis);border-radius:20px;padding:20px}
+.masuk p+p,.masuk ul+p{margin-top:12px}
+.masuk ul{margin-top:12px}
+.masuk li{padding:10px 0}
+b{font-weight:800}
+footer{max-width:720px;margin:34px auto 0;padding:20px 20px 40px;border-top:1px solid var(--garis)}
+footer p+p{margin-top:8px}
+.kecil{font-size:15px}
+@media (min-width:720px){.utama{max-width:1024px;margin:0 auto}.tenda{max-width:1024px;margin:0 auto}main{padding-top:30px}.layar{margin-inline:0;padding-inline:0;overflow:visible}.layar img{width:calc((100% - 24px)/3)}h1{font-size:42px}}
+</style>
+</head>
+<body>
+<header>
+<img class="utama" src="gambar/kantong-usaha.jpg" width="1024" height="500" alt="Gerobak es teh dengan pembeli yang antre di gang kampung, dan tulisan Kantong Usaha">
+<div class="tenda"></div>
+</header>
+<main>
+<div class="merek"><img src="gambar/ikon.png" width="64" height="64" alt=""><h1>Kantong Usaha</h1></div>
+<p>Game jualan santai dengan suasana kampung yang hangat. Mulai dari satu gerobak es teh di gang rumah, racik minumannya, pasang harganya, lalu lihat siapa yang mampir hari ini.</p>
+<p class="status">Untuk HP Android. Sekarang masih uji coba terbatas.</p>
+<div class="layar" tabindex="0" role="group" aria-label="Gambar dari dalam game">
+<img src="gambar/gerobak.webp" width="540" height="960" alt="Gerobak es teh yang ramai pembeli, dengan jumlah gelas terjual dan pemasukan hari itu">
+<img src="gambar/racik.webp" width="540" height="960" alt="Layar meracik minuman: memilih banyaknya teh, es, dan bahan lain">
+<img src="gambar/ruko.webp" width="540" height="960" alt="Usaha yang sudah besar, berjualan dari ruko">
+</div>
+<section>
+<h2>Yang Anda lakukan di game ini</h2>
+<ul>
+<li>Meracik teh dan kopi, lalu menawarkan topping seperti boba dan cincau.</li>
+<li>Mengatur harga dan stok supaya untung tanpa membuat pembeli kabur.</li>
+<li>Membaca cuaca: es laris saat terik, minuman hangat dicari saat hujan.</li>
+<li>Berjualan di gang, depan sekolah, pasar, dan stasiun.</li>
+<li>Naik dari gerobak ke kios, lalu ruko, dan membuka cabang.</li>
+</ul>
+</section>
+<section class="masuk">
+<h2>Tentang masuk dengan Google</h2>
+<p>Masuk dengan Google itu pilihan. Tanpa masuk, game tetap bisa dimainkan, juga tanpa internet.</p>
+<p>Mulai versi 1.16, kalau Anda masuk dengan Google Play Games, game memakai nama gamer dan ID pemain Anda untuk:</p>
+<ul>
+<li><b>Menyimpan permainan</b> di akun Google Anda, supaya bisa dilanjutkan di HP lain.</li>
+<li><b>Menjaga satu permainan hanya milik satu akun.</b> Untuk itu nama gamer, hari terakhir, dan total pendapatan Anda di dalam game dicatat di server kami.</li>
+</ul>
+<p>Papan peringkat belum dibuka. Kalau nanti dibuka, nama gamer dan total pendapatan itu terlihat pemain lain yang masuk.</p>
+<p>Game tidak meminta alamat email, kontak, atau berkas Google Anda. Selengkapnya, termasuk cara menghapus data, ada di <a href="privasi/">Kebijakan Privasi</a>.</p>
+</section>
+</main>
+<footer>
+<p><a href="privasi/">Kebijakan Privasi</a></p>
+<p>Pertanyaan: <a href="mailto:doitforgames@gmail.com">doitforgames@gmail.com</a></p>
+<p class="kecil">Kantong Usaha dibuat oleh rehanajmi.</p>
+</footer>
+</body>
+</html>
